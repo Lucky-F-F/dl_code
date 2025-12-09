@@ -1,0 +1,45 @@
+# ====== Python 和环境文件 ======
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ====== 你的数据、模型和日志目录 ======
+# 数据目录（原始和处理后的数据通常不上传）
+data/raw/**
+data/processed/**
+!data/raw/.keep
+!data/processed/.keep
+
+# 模型文件
+models/**/*.pth
+models/**/*.ckpt
+models/**/*.bin
+models/**/*.h5
+
+# 日志文件
+logs/**/*.log
+logs/**/*.txt
+tensorboard/
+runs/
+
+# ====== 编辑器与IDE文件 ======
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
