@@ -6,7 +6,14 @@ from pathlib import Path
 ROOT_DIR=Path(__file__).parent.parent
 
 # 数据路径
-RAW_DATA_DIR=ROOT_DIR / "data"/"raw"        # 使用 / 操作符 连接路径
+# RAW_DATA_DIR=ROOT_DIR / "data"/"raw"        # 使用 / 操作符 连接路径
+
+# # 修改前（原始本地路径）
+# RAW_DATA_DIR = ROOT_DIR / "data" / "raw"
+
+# 修改后（Kaggle数据集路径）
+RAW_DATA_DIR = Path('/kaggle/input/input-method-raw')  # 请替换为你的数据集名称
+
 PROCESSED_DATA_DIR=ROOT_DIR / "data"/"processed"
 
 # 模型和日志路径
